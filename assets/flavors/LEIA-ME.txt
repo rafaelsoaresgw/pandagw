@@ -1,0 +1,5 @@
+FOTOS REAIS POR SABOR
+1. Coloque a foto aqui (ideal: quadrada, 800x800 px, .jpg ou .webp, ate 150 KB).
+2. No index.html, procure FLAVOR_INFO e adicione photo no sabor. Exemplo:
+   'Nutella':{d:'Nutella cremosa de avela...', photo:'assets/flavors/brownie-nutella.jpg'}
+Sem "photo", o site usa a foto generica da categoria.
