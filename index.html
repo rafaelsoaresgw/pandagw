@@ -1132,6 +1132,47 @@ html{scroll-padding-top:88px}
 .hero-m:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:calc(420*var(--p));z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(16,6,3,0) 0%,rgba(16,6,3,.55) 45%,rgba(16,6,3,.92) 80%,#100603 100%)}
 }
 </style>
+<style id="collection-mobile-css">
+.rc-m{display:none}
+@media(max-width:760px){
+:root{--p:calc(100vw/841)}
+/* ---------- navbar flutuante (design 841px) ---------- */
+.dock{top:calc(89*var(--p));width:calc(768*var(--p));max-width:none}
+.dock-bar{height:calc(93*var(--p));padding:0 calc(33*var(--p)) 0 calc(38*var(--p));border-radius:calc(60*var(--p));overflow:visible;gap:0;
+ background:radial-gradient(ellipse 55% 75% at 50% 118%,rgba(236,140,60,.34),transparent 70%),linear-gradient(180deg,rgba(46,20,8,.62),rgba(14,6,2,.78));
+ border:calc(2.4*var(--p)) solid rgba(196,140,98,.78);box-shadow:0 calc(14*var(--p)) calc(40*var(--p)) rgba(0,0,0,.5),inset 0 0 calc(26*var(--p)) rgba(214,140,80,.07)}
+.dock-bar:before{display:none}
+.dock .dock-progress{display:block;opacity:1;left:22%;right:22%;bottom:calc(-2*var(--p));height:calc(3*var(--p));overflow:visible;border-radius:calc(3*var(--p));background:linear-gradient(90deg,rgba(255,200,140,0),rgba(255,190,125,.85) 28%,#ffd9a8 50%,rgba(255,190,125,.85) 72%,rgba(255,200,140,0));box-shadow:0 0 calc(16*var(--p)) calc(3*var(--p)) rgba(255,160,70,.6),0 0 calc(46*var(--p)) calc(8*var(--p)) rgba(240,130,50,.3)}
+.dock .dock-progress i{display:none}
+.dock-logo{gap:calc(49*var(--p));font:500 calc(43*var(--p))/1 'Cormorant Garamond',Georgia,serif;letter-spacing:0}
+.dock-logo span:last-child{max-width:none!important;overflow:visible!important;background:linear-gradient(180deg,#f6d6b0,#cf9c74);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dock-mark{width:calc(45*var(--p));height:calc(45*var(--p));border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.2C12.7 7.6 16.4 11.3 22.8 12 16.4 12.7 12.7 16.4 12 22.8 11.3 16.4 7.6 12.7 1.2 12 7.6 11.3 11.3 7.6 12 1.2Z' fill='none' stroke='%23e7b78d' stroke-width='1.35' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='12' r='.8' fill='%23e7b78d'/%3E%3C/svg%3E") center/contain no-repeat;font-size:0;color:transparent;box-shadow:none}
+.dock-logo:hover .dock-mark{transform:none;box-shadow:none}
+.dock-actions{gap:calc(62*var(--p))}
+.dock-bag{height:auto;padding:0;border:0;background:none;color:#f2d8b8;gap:0}
+.dock-bag:hover{background:none;border:0}
+.dock-bag svg{width:calc(40*var(--p));height:calc(42*var(--p));stroke-width:1.7}
+.dock-bag .dock-count,.dock-bag .dock-count[data-n="0"]{position:absolute;top:calc(-20*var(--p));right:calc(-17*var(--p));min-width:calc(25*var(--p));height:calc(25*var(--p));padding:0;border-radius:50%;background:linear-gradient(180deg,#dc9560,#c47a44);color:#2a1305;font:700 calc(17*var(--p))/1 var(--sans)}
+.dock-menu{width:calc(32*var(--p));height:calc(26*var(--p));padding:0;border:0;background:none;border-radius:0;color:#f4dbb8}
+.dock-menu svg{width:calc(32*var(--p));height:calc(26*var(--p));stroke-width:1.7;overflow:visible}
+/* ---------- seção do brownie (design 841px) ---------- */
+.royal-collection{padding:0 6vw 22px!important}
+.royal-collection:before{display:none!important}
+.royal-copy,.royal-dessert,.royal-order>.royal-star,.royal-order>h3,.royal-order>h4,.royal-order>.royal-intro{display:none!important}
+.royal-order{padding-top:0!important}
+.rc-m{display:block;position:relative;margin:0 -6vw;width:100vw;height:calc(1742*var(--p));overflow:hidden;isolation:isolate;color:#f3e9de}
+.rc-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 90%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 90%,transparent 100%)}
+.rc-m *{box-sizing:border-box}
+.rc-h2{position:absolute;left:0;width:100%;top:calc(256*var(--p));margin:0;text-align:center;padding-left:calc(16*var(--p));font:500 calc(112.5*var(--p))/calc(100*var(--p)) 'Cormorant Garamond',Georgia,serif;letter-spacing:calc(-4*var(--p));color:#f7efe7;z-index:2}
+.rc-h2 em{display:block;color:#cf8f6a;font-weight:500}
+.rc-orn{position:absolute;left:calc(185*var(--p));width:calc(482*var(--p));height:calc(34*var(--p));z-index:2;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.2C12.7 7.6 16.4 11.3 22.8 12 16.4 12.7 12.7 16.4 12 22.8 11.3 16.4 7.6 12.7 1.2 12 7.6 11.3 11.3 7.6 12 1.2Z' fill='none' stroke='%23d5976a' stroke-width='1.2' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='12' r='.8' fill='%23d5976a'/%3E%3C/svg%3E") center/calc(34*var(--p)) calc(34*var(--p)) no-repeat,linear-gradient(90deg,rgba(214,150,100,0),rgba(222,160,108,.95) 60%) left center/43% calc(2*var(--p)) no-repeat,linear-gradient(270deg,rgba(214,150,100,0),rgba(222,160,108,.95) 60%) right center/43% calc(2*var(--p)) no-repeat}
+.rc-p{position:absolute;left:0;width:100%;text-align:center;margin:0;z-index:2}
+.rc-lead{top:calc(709*var(--p));padding-left:calc(2*var(--p));font:600 calc(25.4*var(--p))/calc(36*var(--p)) 'Cormorant Garamond',Georgia,serif;color:#f3eadf}
+.rc-h3{top:calc(1481*var(--p));font:italic 500 calc(57.5*var(--p))/1.1 'Cormorant Garamond',Georgia,serif;color:#f7efe7}
+.rc-h4{top:calc(1592*var(--p));font:italic 500 calc(41*var(--p))/1.1 'Cormorant Garamond',Georgia,serif;color:#e0a46f}
+.rc-intro{top:calc(1667*var(--p));font:400 calc(21.8*var(--p))/calc(36*var(--p)) 'DM Sans',sans-serif;color:#ece2d8}
+}
+</style>
 </head>
 <body>
 <main>
@@ -1208,7 +1249,17 @@ html{scroll-padding-top:88px}
 
 <div class="seam" aria-hidden="true"></div>
 <section class="shop royal-collection" id="collection" aria-label="Coleção Royal de brownies e brigadeiros">
-  <div class="royal-hero">
+  <div class="rc-m" aria-hidden="false">
+<img class="rc-bg" src="assets/collection-mobile-bg.webp" alt="Brownie de chocolate com morangos, Nutella e brigadeiros" width="841" height="1760" loading="lazy" decoding="async">
+<h2 class="rc-h2">Strawberry<br>Brownie<em>&amp; Nutella<br>Royale</em></h2>
+<div class="rc-orn" style="top:calc(662*var(--p))" aria-hidden="true"></div>
+<p class="rc-p rc-lead">A luscious meeting of dark chocolate, ripe strawberries and silky<br>Nutella — a signature treat worthy of the crown.</p>
+<h3 class="rc-p rc-h3">Brownies &amp; Brigadeiros</h3>
+<div class="rc-orn" style="top:calc(1546*var(--p))" aria-hidden="true"></div>
+<h4 class="rc-p rc-h4">Delícias Reais, em uma só experiência.</h4>
+<p class="rc-p rc-intro">Escolha seus favoritos e monte seu pedido de forma simples. Qualidade,<br>sabor e muito chocolate em cada mordida.</p>
+</div>
+<div class="royal-hero">
     <div class="royal-copy">
       <span class="shop-kicker">THE ROYAL DESSERT COLLECTION · 02 / 04</span>
       <h2>Strawberry<br>Brownie<br><em>&amp; Nutella<br>Royale</em></h2>
