@@ -1137,12 +1137,12 @@ html{scroll-padding-top:88px}
 @media(max-width:760px){
 :root{--k:calc(100vw/841)}
 /* ---------- navbar flutuante (design 841px) ---------- */
-.dock{top:calc(89*var(--k));width:calc(768*var(--k));max-width:none}
+.dock{top:12px;width:calc(768*var(--k));max-width:none}
 .dock-bar{height:calc(93*var(--k));padding:0 calc(33*var(--k)) 0 calc(38*var(--k));border-radius:calc(60*var(--k));overflow:visible;gap:0;
- background:radial-gradient(ellipse 55% 75% at 50% 118%,rgba(236,140,60,.34),transparent 70%),linear-gradient(180deg,rgba(46,20,8,.62),rgba(14,6,2,.78));
+ background:radial-gradient(ellipse 55% 75% at calc(30% + var(--p,0)*40%) 118%,rgba(236,140,60,.34),transparent 70%),linear-gradient(180deg,rgba(46,20,8,.62),rgba(14,6,2,.78));
  border:calc(2.4*var(--k)) solid rgba(196,140,98,.78);box-shadow:0 calc(14*var(--k)) calc(40*var(--k)) rgba(0,0,0,.5),inset 0 0 calc(26*var(--k)) rgba(214,140,80,.07)}
 .dock-bar:before{display:none}
-.dock .dock-progress{display:block;opacity:1;left:22%;right:22%;bottom:calc(-2*var(--k));height:calc(3*var(--k));overflow:visible;border-radius:calc(3*var(--k));background:linear-gradient(90deg,rgba(255,200,140,0),rgba(255,190,125,.85) 28%,#ffd9a8 50%,rgba(255,190,125,.85) 72%,rgba(255,200,140,0));box-shadow:0 0 calc(16*var(--k)) calc(3*var(--k)) rgba(255,160,70,.6),0 0 calc(46*var(--k)) calc(8*var(--k)) rgba(240,130,50,.3)}
+.dock .dock-progress{display:block;opacity:1;left:calc(8% + var(--p,0)*40%);right:auto;width:44%;transition:left .2s linear;bottom:calc(-2*var(--k));height:calc(3*var(--k));overflow:visible;border-radius:calc(3*var(--k));background:linear-gradient(90deg,rgba(255,200,140,0),rgba(255,190,125,.85) 28%,#ffd9a8 50%,rgba(255,190,125,.85) 72%,rgba(255,200,140,0));box-shadow:0 0 calc(16*var(--k)) calc(3*var(--k)) rgba(255,160,70,.6),0 0 calc(46*var(--k)) calc(8*var(--k)) rgba(240,130,50,.3)}
 .dock .dock-progress i{display:none}
 .dock-logo{gap:calc(49*var(--k));font:500 calc(43*var(--k))/1 'Cormorant Garamond',Georgia,serif;letter-spacing:0}
 .dock-logo span:last-child{max-width:none!important;overflow:visible!important;background:linear-gradient(180deg,#f6d6b0,#cf9c74);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -1171,6 +1171,226 @@ html{scroll-padding-top:88px}
 .rc-h3{top:calc(1481*var(--k));font:italic 500 calc(57.5*var(--k))/1.1 'Cormorant Garamond',Georgia,serif;color:#f7efe7}
 .rc-h4{top:calc(1592*var(--k));font:italic 500 calc(41*var(--k))/1.1 'Cormorant Garamond',Georgia,serif;color:#e0a46f}
 .rc-intro{top:calc(1667*var(--k));font:400 calc(21.8*var(--k))/calc(36*var(--k)) 'DM Sans',sans-serif;color:#ece2d8}
+}
+</style>
+<style id="royal-fidelity">
+/* ===== Royal hero — réplica fiel da referência (1919×820), desktop ≥1200px ===== */
+.royal-plate,.royal-glowline{display:none}
+.rb-h{display:none}
+@media(max-width:1199px){
+.royal-copy>p br{display:none}
+.royal-add{overflow:hidden;text-overflow:clip}
+.royal-option-featured .royal-add{font-size:8.5px;letter-spacing:0}
+.royal-option-featured .royal-add b{margin-left:3px}
+}
+@media(max-width:620px){.royal-option-featured .royal-add{font-size:7.5px;padding:8px 2px}.royal-option-featured .royal-add b{margin-left:2px}}
+/* mobile: fotos dos cards não podem invadir título/preço */
+@media(max-width:760px) and (min-width:371px){
+.royal-option{min-height:0;padding:10px 6px 10px}
+.royal-option .royal-option-photo{height:clamp(78px,22vw,104px);margin:0 0 14px;overflow:hidden;position:relative}
+.royal-option .royal-option-photo picture{display:block;width:100%;height:100%}
+.royal-option .royal-option-photo img{transform:none;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+.royal-option h5{margin:0 0 6px}
+}
+@media(max-width:370px){
+.royal-option .royal-option-photo{overflow:hidden}
+.royal-option .royal-option-photo picture{display:block;width:100%;height:100%}
+.royal-option .royal-option-photo img{transform:none;object-fit:contain}
+}
+@media(min-width:1200px){
+.royal-collection{--u:min(1px,calc(100vw/1919));padding-top:0;min-height:0}
+.royal-stage{position:relative;width:100vw;height:calc(820*var(--u));margin:0 0 calc(10*var(--u)) calc(50% - 50vw)}
+.royal-plate{display:block;position:absolute;left:50%;top:0;width:calc(1919*var(--u));height:calc(820*var(--u));margin-left:calc(-959.5*var(--u));z-index:0;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 7%,#000 90%,transparent 100%),linear-gradient(to right,transparent 0,#000 2.5%,#000 97.5%,transparent 100%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to bottom,transparent 0,#000 7%,#000 90%,transparent 100%),linear-gradient(to right,transparent 0,#000 2.5%,#000 97.5%,transparent 100%);mask-composite:intersect}
+.royal-plate img{display:block;width:100%;height:100%}
+.royal-hero{position:absolute;z-index:1;left:50%;top:0;margin:0 0 0 calc(-959.5*var(--u));width:calc(1919*var(--u));height:calc(820*var(--u));max-width:none;min-height:0;display:block}
+.royal-dessert,.royal-intro,.royal-star,.royal-minimum{display:none}
+
+/* esquerda */
+.royal-copy{position:absolute;left:calc(100*var(--u));top:calc(160*var(--u));width:calc(480*var(--u));padding:0;z-index:3}
+.royal-copy .shop-kicker{display:flex;align-items:center;height:calc(26*var(--u));margin-top:calc(-3*var(--u));font:500 max(8px,calc(12.5*var(--u)))/1 var(--sans);letter-spacing:.655em;color:#ece4de;white-space:nowrap}
+.royal-copy .shop-kicker:after{content:"";position:absolute;left:calc(441*var(--u) - 100*var(--u));top:calc(13*var(--u));width:calc(121*var(--u));height:1px;background:linear-gradient(90deg,#d6a07b,#b9825e)}
+.royal-copy h2{margin:calc(23*var(--u)) 0 0 calc(3*var(--u));font:500 calc(104*var(--u))/calc(82*var(--u)) var(--serif);letter-spacing:-.035em;color:#fbf5ee}
+.royal-copy h2 em{display:block;margin-top:calc(-5*var(--u));font-size:calc(107*var(--u));line-height:calc(78.5*var(--u));font-style:italic;font-weight:500;background:linear-gradient(180deg,#dba784 0,#c68660 55%,#b8794f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-right:.08em}
+.royal-copy>p{margin:calc(42*var(--u)) 0 0 calc(7*var(--u));width:calc(480*var(--u));max-width:none;font:400 max(9px,calc(16.7*var(--u)))/calc(26*var(--u)) var(--sans);color:#e9ded4}
+.royal-copy:after{content:"";display:block;margin:calc(18*var(--u)) 0 0 calc(7*var(--u));width:calc(262*var(--u));height:1px;background:linear-gradient(90deg,rgba(230,190,150,.9),rgba(230,190,150,0))}
+
+/* direita */
+.royal-order{position:absolute;left:calc(1368*var(--u));top:calc(140*var(--u));width:calc(490*var(--u));height:calc(580*var(--u));padding:0;z-index:3;display:block}
+.royal-order h3{position:absolute;left:0;top:calc(4*var(--u));margin:0;white-space:nowrap;font:italic 500 calc(42*var(--u))/1.06 var(--serif);color:#f7efe7}
+.royal-order h4{position:absolute;left:0;top:calc(55*var(--u));margin:0;white-space:nowrap;font:italic 500 calc(31*var(--u))/1.1 var(--serif);color:#d6996d}
+.royal-order h4:after{content:"";position:absolute;left:0;top:calc(54*var(--u));width:calc(215*var(--u));height:1px;background:linear-gradient(90deg,rgba(214,160,122,.85),rgba(214,160,122,0))}
+.royal-product-options{position:absolute;left:calc(3*var(--u));top:calc(145.5*var(--u));width:calc(486.5*var(--u));margin:0;display:grid;grid-template-columns:repeat(3,calc(152.5*var(--u)));gap:calc(14.5*var(--u))}
+.royal-option{position:relative;min-height:calc(284.5*var(--u));height:calc(284.5*var(--u));padding:0;border-radius:calc(21*var(--u));border:1px solid rgba(170,116,80,.9);display:block;text-align:center;cursor:default;
+  background:linear-gradient(180deg,rgba(104,52,28,.42),rgba(78,38,20,.34) 55%,rgba(64,30,16,.30));box-shadow:inset 0 0 calc(24*var(--u)) rgba(190,100,50,.05)}
+.royal-option-featured{border-color:rgba(176,120,84,.95)}
+.royal-option .royal-option-photo{position:absolute;inset:0;height:auto;margin:0;pointer-events:none;display:block}
+.royal-option .royal-option-photo img{position:absolute;max-width:none;max-height:none;object-fit:fill;transform:none;filter:none}
+.royal-option:nth-child(1) .royal-option-photo img{left:calc(9*var(--u));top:calc(22*var(--u));width:calc(138*var(--u));height:calc(124*var(--u))}
+.royal-option:nth-child(2) .royal-option-photo img{left:calc(5*var(--u));top:calc(10.5*var(--u));width:calc(144*var(--u));height:calc(140*var(--u))}
+.royal-option:nth-child(3) .royal-option-photo img{left:calc(7*var(--u));top:calc(12.5*var(--u));width:calc(143*var(--u));height:calc(134*var(--u))}
+.royal-option h5{position:absolute;left:0;right:0;top:calc(150*var(--u));margin:0;font:500 calc(20*var(--u))/calc(28*var(--u)) var(--serif);color:#f3e8de;letter-spacing:0}
+.royal-option p{position:absolute;left:0;right:0;top:calc(185*var(--u));margin:0;min-height:0;font:400 max(9px,calc(11.8*var(--u)))/calc(19*var(--u)) var(--sans);color:#cdbcae}
+.royal-option p strong{font-size:max(11px,calc(17*var(--u)));font-weight:600;color:#fbf3ea;line-height:calc(24*var(--u))}
+.royal-add{position:absolute;left:calc(15*var(--u));right:calc(15*var(--u));bottom:calc(10*var(--u));width:auto;height:calc(35.5*var(--u));margin:0;padding:0;display:flex;align-items:center;justify-content:center;border-radius:calc(30*var(--u));border:1px solid rgba(160,105,70,.95);background:rgba(20,8,4,.18);color:#f7ece3;font:600 max(9px,calc(11.6*var(--u))) var(--sans);padding-left:calc(4*var(--u));transition:background .2s,border-color .2s}
+.royal-option-featured .royal-add{font-size:max(8px,calc(10.6*var(--u)));padding-left:calc(1*var(--u))}
+.royal-add b{margin-left:calc(6*var(--u));font-size:max(10px,calc(15*var(--u)));line-height:1;font-weight:400;color:inherit}
+.royal-add:hover{background:rgba(200,140,100,.28);border-color:#d49a72;color:#fff}
+.royal-best{position:absolute;right:calc(-11*var(--u));top:calc(-14*var(--u));width:calc(71*var(--u));height:calc(42*var(--u));display:block;padding:calc(6*var(--u)) 0 0;border-radius:calc(9*var(--u));background:linear-gradient(150deg,#ecab76,#c98052);color:#2b1308;font:500 max(8px,calc(12.5*var(--u)))/calc(15*var(--u)) var(--sans);letter-spacing:0;text-align:center;box-shadow:0 calc(4*var(--u)) calc(12*var(--u)) rgba(0,0,0,.3)}
+.royal-best br{display:none}
+.royal-best .rb-c{display:none}.royal-best .rb-h{display:inline;font-style:normal}
+.royal-best .rb-1,.royal-best .rb-2{text-transform:lowercase}
+.royal-best .rb-1{display:block}
+.royal-best br{display:none}
+.royal-best .rb-1:first-letter{text-transform:uppercase}
+
+.royal-option.selected{border-color:rgba(176,120,84,.95);box-shadow:inset 0 0 calc(24*var(--u)) rgba(190,100,50,.05)}
+
+/* brilho + CTA */
+.royal-glowline{display:block;position:absolute;left:calc(105*var(--u));top:calc(460.5*var(--u));width:calc(282*var(--u));height:calc(2*var(--u));min-height:1px;background:linear-gradient(90deg,transparent,rgba(214,130,66,.38) 25%,rgba(255,196,128,.85) 47%,#fff1cf 52%,rgba(255,196,128,.85) 57%,rgba(214,130,66,.38) 78%,transparent);box-shadow:0 0 calc(10*var(--u)) rgba(240,150,70,.45)}
+.royal-cta{position:absolute;left:calc(103*var(--u));top:calc(493*var(--u));width:calc(313.5*var(--u));height:calc(68*var(--u));min-height:0;margin:0;display:flex;align-items:center;justify-content:center;gap:calc(19*var(--u));padding-left:calc(9*var(--u));border-radius:calc(40*var(--u));
+  background:linear-gradient(180deg,rgba(255,236,216,.14),rgba(255,236,216,0) 42%,rgba(70,26,8,.14)),linear-gradient(110deg,#e1a780 0%,#d99d70 48%,#bf7a50 100%);border:1px solid rgba(238,196,160,.55);color:#1f0f07;font:600 max(11px,calc(16.5*var(--u))) var(--sans);letter-spacing:0;
+  box-shadow:0 calc(8*var(--u)) calc(26*var(--u)) rgba(185,105,58,.22);transition:filter .2s,transform .2s}
+.royal-cta:hover{filter:brightness(1.07);transform:translateY(-2px)}
+.royal-cta:before,.royal-cta:after{content:"";position:absolute;left:50%;width:calc(70*var(--u));height:calc(2*var(--u));margin-left:calc(-35*var(--u));background:radial-gradient(ellipse at center,#ffc885,rgba(255,170,90,0) 70%);filter:blur(.6px)}
+.royal-cta:before{top:calc(-1*var(--u));opacity:.55}.royal-cta:after{bottom:calc(-1*var(--u))}
+.royal-cta span{font-size:calc(25*var(--u));font-weight:300;line-height:1}
+.royal-footer{margin-top:calc(18*var(--u))}
+}
+</style>
+<style>
+/* ===== Montador de pedido — layout fiel à referência (Panda Doces · Escolha seus sabores) ===== */
+.royal-build{--C:min(1413px,calc(100vw - 48px));--PW:calc(var(--C) - 376px);width:var(--C);max-width:none;margin:30px 0 0 calc(50% - var(--C)/2);grid-template-columns:minmax(0,1fr) 348px;gap:28px;align-items:start;isolation:isolate}
+/* fundo: ondas e pedaços de chocolate do layout (recortados da referência) */
+.royal-build:before{content:"";position:absolute;z-index:-1;pointer-events:none;left:calc(var(--C)*-.0955);bottom:calc(var(--C)*-.0418);width:calc(var(--C)*1.1833);aspect-ratio:1672/941;background:url(assets/builder/build-bg.webp) center/100% 100% no-repeat;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 36px,#000 calc(100% - 36px),transparent),linear-gradient(to bottom,transparent,#000 9%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 36px,#000 calc(100% - 36px),transparent),linear-gradient(to bottom,transparent,#000 9%);mask-composite:intersect}
+.royal-build .build-panel,.royal-build .royal-cart{border:1px solid rgba(200,138,96,.55);border-radius:26px;background:linear-gradient(160deg,rgba(40,17,8,.80),rgba(22,9,4,.88));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 0 0 1px rgba(255,190,130,.04) inset,0 0 38px rgba(190,100,50,.10),0 22px 60px rgba(0,0,0,.35)}
+.royal-build .build-panel{padding:0 28px 26px;overflow:hidden;position:relative}
+
+/* hero */
+.bh{position:relative;min-height:max(calc(var(--PW)*.3992),388px);margin:0 -28px}
+.bh-photo{position:absolute;top:0;right:0;bottom:0;width:calc((var(--PW))*.512);pointer-events:none}
+.bh-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center;opacity:0;transition:opacity .5s ease;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 26%),linear-gradient(to bottom,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 26%),linear-gradient(to bottom,#000 86%,transparent);mask-composite:intersect}
+.bh-photo img.on{opacity:1}
+.bh-copy{position:relative;z-index:2;padding:24px 28px 16px 46px;max-width:58%}
+.bh-kicker{display:block;font:500 11px/1 var(--sans);letter-spacing:.21em;color:#d9a27c;text-transform:uppercase}
+.bh-title{font:500 clamp(40px,3.55vw,54px)/1 var(--serif);letter-spacing:-.01em;color:#f8efe6;margin:7px 0 5px;white-space:nowrap}
+.bh-title em{font-style:italic;color:#dca37b;background:linear-gradient(180deg,#e8b790,#c98a62);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-right:.05em}
+.bh-sub{font:400 13px/1.5 var(--sans);color:#dccdc1;margin:0 0 16px;max-width:540px}
+.royal-build .build-tabs{display:flex;gap:14px;margin:0;border:0;padding:0}
+.royal-build .build-tabs button{height:42px;min-width:126px;justify-content:center;padding:0 24px;border:1px solid rgba(226,176,138,.55);border-radius:30px;background:rgba(20,8,3,.25);color:#f5e9de;font:500 17px/1 var(--serif);letter-spacing:.01em}
+.royal-build .build-tabs button[aria-selected="true"]{background:linear-gradient(110deg,#e9b88f,#d39a70);border-color:transparent;color:#2a1207;box-shadow:0 6px 20px rgba(200,120,60,.22)}
+.bh-rule{display:block;height:1px;width:min(100%,540px);margin:17px 0 0;background:linear-gradient(90deg,rgba(230,180,140,.75),rgba(230,180,140,.18) 70%,transparent)}
+.bh-info{padding-top:24px}
+.bh-kicker2{display:block;font:500 11px/1 var(--sans);letter-spacing:.21em;color:#d9a27c;text-transform:uppercase}
+.bh-name{font:italic 500 clamp(26px,2.3vw,33px)/1.03 var(--serif);color:#f6eadf;margin:15px 0 8px;max-width:330px}
+.bh-desc{font:400 14.5px/1.3 var(--sans);color:#e1d2c6;margin:0 0 14px;max-width:310px}
+.bh-more{display:inline-flex;align-items:center;gap:8px;height:31px;padding:0 15px;border:1px solid rgba(240,214,190,.75);border-radius:20px;background:rgba(20,8,3,.25);color:#f8eee4;font:500 13px/1 var(--sans);cursor:pointer;transition:.2s}
+.bh-more svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bh-more:hover{background:rgba(226,170,125,.2);border-color:#f0c9a8}
+.bh-info.swap>*{animation:scSwap .4s ease both}
+
+/* tamanhos */
+.royal-build #panelBrownie,.royal-build #panelBrigadeiro{margin-top:0}
+.royal-build .size-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 26px}
+.royal-build .size-btn{flex-direction:row;justify-content:center;align-items:center;gap:20px;height:96px;padding:0 14px;border:1px solid rgba(190,128,86,.5);border-radius:14px;background:rgba(18,7,3,.55);color:#f5e9de;transition:border-color .2s,background .2s,box-shadow .2s}
+.royal-build .size-btn .size-img{height:auto;margin:0;flex:none;width:80px;justify-content:center;align-items:center}
+.royal-build .size-btn .size-img img{width:auto;max-width:80px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5))}
+.royal-build .size-btn .sz-t{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;min-width:0}
+.royal-build .size-btn .sz-t b{font:500 24px/1 var(--serif);color:#f8eee4}
+.royal-build .size-btn .sz-t em{font:400 13px/1.2 var(--serif);font-style:normal;color:#c5b2a4;letter-spacing:.01em}
+.royal-build .size-btn .sz-t strong{font:600 11.5px/1.2 var(--sans);color:#d9a27c;letter-spacing:.04em}
+.royal-build .size-btn:hover{border-color:#e0aa7d}
+.royal-build .size-btn.active{border:2px solid #efb98a;background:linear-gradient(180deg,rgba(104,52,26,.62),rgba(74,36,18,.55));box-shadow:0 0 0 1px rgba(255,200,150,.18),0 0 22px rgba(236,150,84,.38),inset 0 0 26px rgba(230,140,70,.10)}
+.royal-build .size-btn.active .sz-t strong{color:#f0c9a8}
+
+/* sabores */
+.flavors-label{font:500 12px/1 var(--sans);letter-spacing:.24em;color:#d9a27c;margin:0 0 14px 3px;scroll-margin-top:100px}
+.royal-build .panel-note{margin:0 0 18px 3px}
+.royal-build .flavor-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 12px}
+.royal-build .flavor{height:46px;padding:0 10px 0 7px;gap:12px;border:1px solid rgba(180,120,80,.32);border-radius:12px;background:rgba(14,5,2,.45)}
+.royal-build .flavor-thumb{width:46px;height:38px;border-radius:50%;border:0;background:rgba(20,8,3,.6)}
+.royal-build .flavor-thumb img.ref{object-fit:cover;transform:scale(1.04)}
+.royal-build .flavor:hover .flavor-thumb,.royal-build .flavor.on .flavor-thumb{transform:none;border:0}
+.royal-build .flavor.on{border-color:#e0aa7d;background:rgba(150,80,40,.22)}
+.royal-build .flavor-name{font:500 16.5px/1.05 var(--serif);color:#f5eadf;letter-spacing:.005em}
+.royal-build .flavor .qty-controls{gap:9px}
+.royal-build .flavor .qty-controls button{width:26px;height:26px;border:1px solid rgba(205,145,102,.6);font-size:15px;line-height:1;color:#f4e9e0;padding:0 0 1px}
+.royal-build .flavor .qty-controls button:last-child{border-color:#dba273}
+.royal-build .flavor-qty{min-width:20px;font:400 14.5px var(--sans);color:#f8eee4;text-align:center}
+
+/* carrinho */
+.royal-build .royal-cart{padding:26px 24px 24px}
+.royal-build .cart-head{border:0;padding:0 0 4px;align-items:center}
+.royal-build .cart-head h3{display:none}
+.royal-build .cart-head .product-tag{font:500 13px/1 var(--sans);letter-spacing:.24em;color:#e6c3a6;text-transform:none}
+.royal-build .cart-head .product-tag{font-size:0}
+.royal-build .cart-head .product-tag:after{content:"SEU PEDIDO";font:500 13px/1 var(--sans);letter-spacing:.24em;color:#e8c8ad}
+.royal-build .cart-count{display:none}
+.royal-build .cart-clear{display:grid;place-items:center;width:30px;height:30px;border:0;background:none;color:#d9a27c;cursor:pointer;padding:0}
+.royal-build .cart-clear svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.royal-build .cart-clear:hover{color:#f4d3b6}
+.royal-build .cart-empty{padding:36px 8px 28px;text-align:center;border-bottom:1px solid rgba(190,128,86,.28)}
+.royal-build .cart-empty .ce-ico{width:52px;height:46px;fill:none;stroke:#dba273;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin:0 auto 14px;display:block}
+.royal-build .cart-empty strong{display:block;font:600 14px/1.3 var(--sans);color:#f6ece2;margin-bottom:12px}
+.royal-build .cart-empty p{margin:0;font:400 13px/1.55 var(--sans);color:#d1c0b3}
+.royal-build .cart-items{padding:6px 0 4px;border-bottom:1px solid rgba(190,128,86,.28)}
+.royal-build .cart-bottom{border:0;padding-top:0}
+.royal-build .cart-total{margin:0;padding:22px 0 10px;align-items:center}
+.royal-build .cart-total span{font:500 21px/1 var(--serif);letter-spacing:0;text-transform:none;color:#f6eadf}
+.royal-build .cart-total strong{font:500 21px/1 var(--serif);color:#f6eadf}
+.royal-build .cart-ship{display:flex;align-items:center;gap:10px;padding:8px 0 20px;font:400 13px/1 var(--sans);color:#d6c5b8}
+.royal-build .cart-ship svg{width:24px;height:18px;fill:none;stroke:#d9a27c;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.royal-build .cart-ship span{flex:1}
+.royal-build .cart-ship b{font:500 18px/1 var(--serif);color:#f6eadf}
+.royal-build .cart-promo{display:flex;align-items:center;gap:12px;height:56px;padding:0 18px;border:1px solid rgba(200,140,100,.5);border-radius:30px;background:rgba(14,5,2,.4)}
+.royal-build .cart-promo svg{width:22px;height:22px;flex:none;fill:none;stroke:#d9a27c;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.royal-build .cart-promo input{flex:1;min-width:0;border:0;outline:0;background:none;color:#f4e9e0;font:400 13px var(--sans)}
+.royal-build .cart-promo input::placeholder{color:#a8978b}
+.royal-build .cart-promo .pr-arrow{width:20px;height:20px;stroke:#e8c4a4}
+.royal-build .minimum-progress{margin-top:18px}
+.royal-build .customer-label{margin:16px 0 7px}
+.royal-build .checkout-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:58px;margin-top:20px;border:0;border-radius:30px;background:linear-gradient(110deg,#e6b087,#d49a70 55%,#c4875f);color:#2a1207;font:500 20px/1 var(--serif);letter-spacing:0;text-transform:none;box-shadow:0 8px 26px rgba(196,110,56,.28),inset 0 1px 0 rgba(255,235,215,.35);cursor:pointer}
+.royal-build .checkout-btn span{font:400 20px/1 var(--sans)}
+.royal-build .checkout-btn:disabled{opacity:.8;cursor:not-allowed;box-shadow:none}
+
+/* telas médias / mobile */
+@media(max-width:1180px){
+ .royal-build .flavor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bh-copy{max-width:64%}
+}
+@media(max-width:900px){
+ .royal-build{--C:calc(100vw - 32px);--PW:var(--C);grid-template-columns:1fr;margin-top:22px}
+ .royal-build:before{left:-16px;bottom:-30px;width:100vw;aspect-ratio:auto;height:100%;background-size:cover;background-position:center bottom}
+ .royal-build .build-panel{padding:0 16px 20px;border-radius:22px}
+ .bh{margin:0 -16px}
+ .bh-copy{padding-left:28px;max-width:62%}
+ .royal-build .size-picker{gap:10px}
+ .royal-build .size-btn{gap:12px;padding:0 10px}
+ .royal-build .size-btn .size-img{width:60px}
+ .royal-build .size-btn .size-img img{max-width:60px}
+ .royal-build .flavor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ .bh{min-height:0;display:flex;flex-direction:column}
+ .bh-photo{position:relative;order:3;width:100%;height:215px;margin-top:6px;top:auto;right:auto;bottom:auto}
+ .bh-photo img{object-position:center center;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 64%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 64%,transparent);-webkit-mask-composite:source-over;mask-composite:add}
+ .bh-copy{display:contents}
+ .bh-kicker,.bh-title,.bh-sub,.bh-rule,.royal-build .build-tabs{margin-left:20px;margin-right:20px}
+ .bh-kicker{margin-top:26px}
+ .bh-title{white-space:normal;font-size:clamp(34px,9vw,46px)}
+ .bh-sub{margin-bottom:18px}
+ .royal-build .build-tabs button{flex:1;min-width:0;padding:0 10px}
+ .bh-rule{display:none}
+ .bh-info{order:4;padding:0 20px;margin-top:-26px;position:relative;z-index:2}
+ .bh-name,.bh-desc{max-width:none}
+ .royal-build .size-picker{grid-template-columns:1fr;gap:8px;margin-top:16px}
+ .royal-build .size-btn{height:78px;justify-content:flex-start;padding:0 18px;gap:18px}
+ .royal-build .size-btn .size-img{width:80px}
+ .royal-build .size-btn .size-img img{max-width:80px}
+ .royal-build .flavor-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -1259,11 +1479,13 @@ html{scroll-padding-top:88px}
 <h4 class="rc-p rc-h4">Delícias Reais, em uma só experiência.</h4>
 <p class="rc-p rc-intro">Escolha seus favoritos e monte seu pedido de forma simples. Qualidade,<br>sabor e muito chocolate em cada mordida.</p>
 </div>
-<div class="royal-hero">
+<div class="royal-stage">
+    <div class="royal-plate" aria-hidden="true"><img src="assets/royal-plate.webp" width="1919" height="820" loading="lazy" decoding="async" alt=""></div>
+    <div class="royal-hero">
     <div class="royal-copy">
-      <span class="shop-kicker">THE ROYAL DESSERT COLLECTION · 02 / 04</span>
+      <span class="shop-kicker">FEITO COM AMOR PARA TI</span>
       <h2>Strawberry<br>Brownie<br><em>&amp; Nutella<br>Royale</em></h2>
-      <p>A luscious meeting of dark chocolate, ripe strawberries and silky Nutella — a signature treat worthy of the crown.</p>
+      <p>Um encontro irresistível entre chocolate amargo,<br>morangos frescos e Nutella em cada mordida.</p>
     </div>
 
     <div class="royal-dessert" aria-label="Brownie de chocolate com morangos, Nutella e brigadeiros">
@@ -1278,25 +1500,25 @@ html{scroll-padding-top:88px}
 
       <div class="royal-product-options">
         <article class="royal-option">
-          <div class="royal-option-photo"><img src="assets/brownie-royale.webp" width="360" height="329" loading="lazy" decoding="async" alt="Brownie à la Royale"></div>
-          <h5>Brownies</h5>
-          <p>a partir de<br><strong>25 MXN</strong></p>
+          <div class="royal-option-photo"><picture><source media="(min-width:1200px)" srcset="assets/royal-card-brownie.webp"><img src="assets/brownie-royale.webp" width="360" height="329" loading="lazy" decoding="async" alt="Brownie"></picture></div>
+          <h5>Brownie</h5>
+          <p>A partir de<br><strong>35 MXN</strong></p>
           <button class="royal-add" type="button" data-go="brownie">Escolher <b>→</b></button>
         </article>
 
         <article class="royal-option">
-          <div class="royal-option-photo"><img src="assets/83836_sem_fundo-320.webp" width="320" height="327" loading="lazy" decoding="async" alt="Brigadeiro gourmet de chocolate"></div>
-          <h5>Brigadeiros</h5>
-          <p>cada, mín. 12 un.<br><strong>25 MXN</strong></p>
+          <div class="royal-option-photo"><picture><source media="(min-width:1200px)" srcset="assets/royal-card-brigadeiro.webp"><img src="assets/83836_sem_fundo-320.webp" width="320" height="327" loading="lazy" decoding="async" alt="Brigadeiro gourmet de chocolate"></picture></div>
+          <h5>Brigadeiro</h5>
+          <p>A partir de<br><strong>15 MXN</strong></p>
           <button class="royal-add" type="button" data-go="brigadeiro">Escolher <b>→</b></button>
         </article>
 
         <article class="royal-option royal-option-featured">
-          <span class="royal-best">♛<br>MAIS<br>PEDIDO</span>
-          <div class="royal-option-photo"><img src="assets/brownie-strawberry-nutella.webp" width="360" height="329" loading="lazy" decoding="async" alt="Combo de brownie e brigadeiros"></div>
-          <h5>Combo Especial</h5>
-          <p>Brownie +<br>12 Brigadeiros</p>
-          <button class="royal-add" type="button" data-go="brownie">Montar combo <b>→</b></button>
+          <span class="royal-best"><i class="rb-c">♛<br></i><span class="rb-1">MAIS</span><br><span class="rb-2">PEDIDO</span><i class="rb-h"> ♡</i></span>
+          <div class="royal-option-photo"><picture><source media="(min-width:1200px)" srcset="assets/royal-card-caixa.webp"><img src="assets/brownie-strawberry-nutella.webp" width="360" height="329" loading="lazy" decoding="async" alt="Caixa especial com brownies e brigadeiros"></picture></div>
+          <h5>Caixa Especial</h5>
+          <p>Com Brownies<br>e Brigadeiros</p>
+          <button class="royal-add" type="button" data-go="brownie">Montar sua caixa <b>→</b></button>
         </article>
       </div>
 
@@ -1305,38 +1527,45 @@ html{scroll-padding-top:88px}
         <p><strong>Pedido mínimo: 350 MXN no total</strong><br>Combine brownies e brigadeiros · Brigadeiros: mínimo de 12 unidades</p>
       </div>
 
-      <a class="royal-cta" href="#monte-pedido">FAZER PEDIDO <span>→</span></a>
+      <i class="royal-glowline" aria-hidden="true"></i>
+      <a class="royal-cta" href="#monte-pedido">Fazer meu pedido <span>→</span></a>
     </div>
+  </div>
   </div>
 
   <div class="royal-build" id="monte-pedido">
     <div class="build-panel">
-      <span class="shop-kicker">MONTE A SUA PAQUETA</span>
-      <h3 class="build-title">Escolha seus <em>sabores</em></h3>
-      <p class="build-sub">Você arma a paqueta do seu jeito. Pedido mínimo de 350 MXN, combinando brownies e brigadeiros.</p>
+      <div class="bh">
+        <div class="bh-photo" aria-hidden="true"><img id="scImgA" alt=""><img id="scImgB" alt=""></div>
+        <div class="bh-copy">
+          <span class="bh-kicker">ESCOLHA SEUS DOCES</span>
+          <h3 class="bh-title">Escolha seus <em>sabores</em></h3>
+          <p class="bh-sub">Selecione os sabores de brownies e brigadeiros que deseja adicionar ao seu pedido.</p>
 
-      <div class="build-tabs" role="tablist" aria-label="Tipo de doce">
-        <button type="button" role="tab" id="tabBrownie" aria-selected="true" aria-controls="panelBrownie" data-tab="brownie">Brownies <span class="tab-badge" id="badgeBrownie" hidden>0</span></button>
-        <button type="button" role="tab" id="tabBrigadeiro" aria-selected="false" aria-controls="panelBrigadeiro" data-tab="brigadeiro">Brigadeiros <span class="tab-badge" id="badgeBrigadeiro" hidden>0</span></button>
-      </div>
+          <div class="build-tabs" role="tablist" aria-label="Tipo de doce">
+            <button type="button" role="tab" id="tabBrownie" aria-selected="true" aria-controls="panelBrownie" data-tab="brownie">Brownies <span class="tab-badge" id="badgeBrownie" hidden>0</span></button>
+            <button type="button" role="tab" id="tabBrigadeiro" aria-selected="false" aria-controls="panelBrigadeiro" data-tab="brigadeiro">Brigadeiros <span class="tab-badge" id="badgeBrigadeiro" hidden>0</span></button>
+          </div>
+          <i class="bh-rule" aria-hidden="true"></i>
 
-      <div class="showcase" id="showcase">
-        <div class="showcase-photo" aria-hidden="true"><img id="scImgA" alt=""><img id="scImgB" alt=""></div>
-        <div class="showcase-copy" id="scCopy" aria-live="polite">
-          <span class="showcase-kicker" id="scKicker"></span>
-          <h4 class="showcase-name" id="scName"></h4>
-          <p class="showcase-desc" id="scDesc"></p>
-          <span class="showcase-price" id="scPrice"></span>
+          <div class="bh-info" id="scCopy" aria-live="polite">
+            <span class="bh-kicker2" id="scKicker"></span>
+            <h4 class="bh-name" id="scName"></h4>
+            <p class="bh-desc" id="scDesc"></p>
+            <button type="button" class="bh-more" id="scMore">Saber mais <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </div>
 
       <div id="panelBrownie" role="tabpanel" aria-labelledby="tabBrownie">
         <div class="size-picker" id="sizePicker" role="radiogroup" aria-label="Tamanho do brownie"></div>
+        <div class="flavors-label" id="flavorsLabel">SABORES</div>
         <div class="flavor-grid" id="gridBrownie"></div>
       </div>
 
       <div id="panelBrigadeiro" role="tabpanel" aria-labelledby="tabBrigadeiro" hidden>
         <p class="panel-note">Brigadeiro gourmet · <strong>25 MXN</strong> cada · mínimo de <strong>12 unidades</strong></p>
+        <div class="flavors-label">SABORES</div>
         <div class="flavor-grid" id="gridBrigadeiro"></div>
       </div>
     </div>
@@ -1344,14 +1573,16 @@ html{scroll-padding-top:88px}
     <div class="cart-backdrop" id="cartBackdrop" aria-hidden="true"></div>
     <div class="royal-cart-wrap" id="royal-cart">
       <aside class="cart royal-cart" aria-label="Seu pedido">
-        <div class="cart-head"><div><span class="product-tag">YOUR ROYAL SELECTION</span><h3>Seu pedido</h3></div><div class="cart-head-r"><span class="cart-count" id="cartCount">0</span><button class="cart-close" id="cartClose" type="button" aria-label="Fechar pedido">×</button></div></div>
-        <div class="cart-empty" id="cartEmpty"><span>✧</span><p>Seu carrinho está esperando<br>por algo delicioso.</p></div>
+        <div class="cart-head"><div><span class="product-tag">YOUR ROYAL SELECTION</span><h3>Seu pedido</h3></div><div class="cart-head-r"><span class="cart-count" id="cartCount">0</span><button class="cart-clear" id="cartClear" type="button" aria-label="Limpar pedido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v6M14 11v6"/></svg></button><button class="cart-close" id="cartClose" type="button" aria-label="Fechar pedido">×</button></div></div>
+        <div class="cart-empty" id="cartEmpty"><svg class="ce-ico" viewBox="0 0 64 56" aria-hidden="true"><path d="M3 9h8l7 28h30l6-20H15"/><circle cx="23" cy="47" r="3.6"/><circle cx="43" cy="47" r="3.6"/><path d="M32 2v10M27 7h10"/></svg><strong>Seu pedido ainda está vazio</strong><p>Adicione deliciosos sabores para começar sua experiência.</p></div>
         <div class="cart-items" id="cartItems"></div>
         <div class="cart-bottom">
-          <div class="cart-total"><span>Total</span><strong id="cartTotal">0 MXN</strong></div>
+          <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">—</strong></div>
+          <div class="cart-ship"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M1.500 2.500h15v12h-15zM16.500 6.500h5l4 4.500v3.500h-9zM1.500 14.500h-0"/><circle cx="7" cy="16.500" r="2"/><circle cx="21" cy="16.500" r="2"/></svg><span>Entrega (opcional)</span><b>—</b></div>
+          <label class="cart-promo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 12.200 12 3.700h7.500v7.500L11 19.700z"/><circle cx="15.500" cy="8" r="1.200"/></svg><input type="text" id="promoCode" placeholder="Código promocional" autocomplete="off"><svg class="pr-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></label>
           <div class="minimum-progress"><div class="progress-label"><span>Mínimo do pedido</span><strong>350 MXN</strong></div><div class="progress-track"><i id="progressFill"></i></div><small id="progressText" aria-live="polite">Adicione produtos para montar seu pedido.</small></div>
           <label class="customer-label" for="customerName">Seu nome</label><input id="customerName" class="customer-input" type="text" placeholder="Como podemos te chamar?">
-          <button class="checkout-btn" id="checkoutBtn" type="button" disabled>Finalizar pedido <span>→</span></button>
+          <button class="checkout-btn" id="checkoutBtn" type="button" disabled>Finalizar Pedido <span>→</span></button>
           <p class="cart-footnote">O pedido é enviado para confirmação de disponibilidade e entrega.</p>
         </div>
       </aside>
@@ -1502,9 +1733,9 @@ const WHATSAPP_NUMBER = '';
 const MIN_ORDER = 350;          // pedido mínimo total (MXN)
 const MIN_BRIGADEIROS = 12;     // mínimo de brigadeiros, se houver brigadeiros no pedido
 const BROWNIE_SIZES = [
-  {id:'mini',   label:'Mini',   price:25},
-  {id:'medio',  label:'Médio',  price:40},
-  {id:'grande', label:'Grande', price:400}
+  {id:'mini',   label:'Mini',   price:25,  portions:'1 porção'},
+  {id:'medio',  label:'Médio',  price:40,  portions:'2 porções'},
+  {id:'grande', label:'Grande', price:400, portions:'4 porções'}
 ];
 const BROWNIE_FLAVORS = ['Tradicional','Nuez','Nuez con chispas','Almendras','Trufa','Café','Glass','Chispas de chocolate','Cajeta','Nutella','Crema de maní','Marmelada','Brigadeiro','Frutos rojos','Galleta'];
 const BRIGADEIRO_PRICE = 25;
@@ -1557,8 +1788,13 @@ const FLAVOR_INFO = {
   }
 };
 const SHOW_DEFAULT = {
-  brownie:   {kicker:'Brownies', name:'Molhadinho por dentro, chocolate por fora', d:'Passe o mouse (ou toque) em um sabor para ver como ele fica.'},
-  brigadeiro:{kicker:'Brigadeiros', name:'Muito chocolate em cada mordida', d:'Passe o mouse (ou toque) em um sabor para ver como ele fica.'}
+  brownie:   {kicker:'Brownie', name:'Autêntico por dentro, chocolate por fora', d:'Brownie artesanal de chocolate belga, com casquinha crocante e coração macio.', img:'assets/builder/hero-brownie-scene.webp'},
+  brigadeiro:{kicker:'Brigadeiro', name:'Muito chocolate em cada mordida', d:'Brigadeiro gourmet, cremoso por dentro e coberto de granulado.', img:'assets/builder/brig-show.webp'}
+};
+/* miniaturas de sabor (recortes do layout de referência) */
+const REF_THUMB = {
+  brownie:{'Tradicional':'tradicional','Nuez':'nutzz','Nuez con chispas':'nozes-chips','Almendras':'nozes-chips','Trufa':'choco','Café':'cafe','Glass':'tradicional','Chispas de chocolate':'chips-chocolate','Cajeta':'maracuja','Nutella':'kinder','Crema de maní':'alfajorzinho','Marmelada':'maracuja','Brigadeiro':'choco','Frutos rojos':'morango','Galleta':'oreo'},
+  brigadeiro:{'Coco':'coco'}
 };
 function imagesFor(kind,flavor){
   const info=(FLAVOR_INFO[kind]||{})[flavor]||{};
@@ -1568,8 +1804,9 @@ function imagesFor(kind,flavor){
 }
 function thumbEl(kind,flavor,cls){
   const im=imagesFor(kind,flavor), wrap=document.createElement('span');wrap.className=cls;
-  const img=document.createElement('img');img.src=im.thumb;img.alt='';img.loading='lazy';img.decoding='async';img.width=96;img.height=96;
-  if(im.cut)img.className='cut';
+  const ref=(REF_THUMB[kind]||{})[flavor];
+  const img=document.createElement('img');img.src=ref?`assets/ref/th-${ref}.webp`:im.thumb;img.alt='';img.loading='lazy';img.decoding='async';img.width=96;img.height=96;
+  if(ref)img.className='ref';else if(im.cut)img.className='cut';
   wrap.append(img);return wrap;
 }
 /* ================================================== */
@@ -1623,24 +1860,17 @@ function setShowImg(src,cut){
   nxt.src=src;
 }
 function sizePriceText(){const z=sizeById(currentSize);return `${z.label} · ${z.price} MXN`}
-function showText(kicker,name,desc,price){
-  $('scKicker').textContent=kicker;$('scName').textContent=name;$('scDesc').textContent=desc;$('scPrice').textContent=price;
+function showText(kicker,name,desc){
+  $('scKicker').textContent=kicker;$('scName').textContent=name;$('scDesc').textContent=desc;
   scCopy.classList.remove('swap');void scCopy.offsetWidth;scCopy.classList.add('swap');
 }
 let lastBrownie=BROWNIE_FLAVORS[0];
-function preview(kind,flavor){
-  if(kind==='brownie')lastBrownie=flavor;
-  const key=kind+'|'+flavor;
-  if(scPrev===key)return; scPrev=key;
-  const info=(FLAVOR_INFO[kind]||{})[flavor]||{}, im=imagesFor(kind,flavor);
-  setShowImg(im.show,im.cut);
-  showText(kind==='brownie'?'Brownie':'Brigadeiro gourmet',flavor,info.d||'',kind==='brownie'?sizePriceText():`${BRIGADEIRO_PRICE} MXN cada`);
-}
+function preview(kind,flavor){ if(kind==='brownie')lastBrownie=flavor; /* vitrine fixa, igual ao layout de referência */ }
 function previewDefault(kind){
   scPrev='default|'+kind;
-  const d=SHOW_DEFAULT[kind], im=kind==='brownie'?IMG.brownie:IMG.brigDark;
-  setShowImg(im.show,im.cut);
-  showText(d.kicker,d.name,d.d,kind==='brownie'?'a partir de '+BROWNIE_SIZES[0].price+' MXN':`${BRIGADEIRO_PRICE} MXN cada`);
+  const d=SHOW_DEFAULT[kind];
+  setShowImg(d.img,false);
+  showText(d.kicker,d.name,d.d);
 }
 function syncGrids(){
   document.querySelectorAll('.flavor').forEach(row=>{
@@ -1656,8 +1886,8 @@ function buildSizes(){
   BROWNIE_SIZES.forEach(z=>{
     const b=document.createElement('button');b.type='button';b.setAttribute('role','radio');
     b.setAttribute('aria-checked',z.id===currentSize);b.className='size-btn'+(z.id===currentSize?' active':'');
-    const idx=BROWNIE_SIZES.indexOf(z), h=[30,42,56][idx]||44;
-    b.innerHTML=`<i class="size-img"><img src="${IMG.brownie.thumb}" alt="" style="height:${h}px"></i><span>${z.label}</span><strong>${z.price} MXN</strong>`;
+    const idx=BROWNIE_SIZES.indexOf(z), h=[60,66,74][idx]||64;
+    b.innerHTML=`<i class="size-img"><img src="assets/ref/cube.webp" alt="" style="height:${h}px"></i><span class="sz-t"><b>${z.label}</b><em>(${z.portions})</em><strong>${z.price} MXN</strong></span>`;
     b.addEventListener('click',()=>{currentSize=z.id;buildSizes();syncGrids();if(scPrev&&scPrev.startsWith('brownie|')){scPrev=null;preview('brownie',lastBrownie)}});
     box.append(b);
   });
@@ -1674,6 +1904,8 @@ function showTab(tab,scroll){
   if(scroll)$('monte-pedido').scrollIntoView({behavior:'smooth',block:'start'});
 }
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab,false)));
+$('scMore').addEventListener('click',()=>{const g=document.querySelector('#panelBrownie:not([hidden]) .flavors-label, #panelBrigadeiro:not([hidden]) .flavors-label');if(g)g.scrollIntoView({behavior:'smooth',block:'start'})});
+$('cartClear').addEventListener('click',()=>{cart.clear();renderAll()});
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();showTab(b.dataset.go,true)}));
 
 /* ----- carrinho ----- */
@@ -1702,7 +1934,7 @@ function renderCart(){
   });
   const t=totals(), has=t.count>0;
   cartCount.textContent=t.count;cartEmpty.hidden=has;cartItems.hidden=!has;
-  cartTotal.textContent=fmt(t.total);
+  cartTotal.textContent=has?fmt(t.total):'—';
   progressFill.style.width=Math.min(100,t.total/MIN_ORDER*100)+'%';
   const missingMoney=MIN_ORDER-t.total, missingBrig=t.brig>0&&t.brig<MIN_BRIGADEIROS?MIN_BRIGADEIROS-t.brig:0;
   let msg, ok=false;
