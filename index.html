@@ -834,6 +834,9 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .gift-btn{width:100%}
 }
 
+/* camuflagem: o fim da seção anterior escurece suavemente até a cor do topo de "Caixas" (sem linha de divisória) */
+.royal-collection+.seam:after{content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(64px,6.5vw,92px);z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(16,7,2,0) 0,rgba(16,7,2,.5) 38%,rgba(16,7,2,.92) 78%,#100702 100%)}
+.gifts-stage:before{background:linear-gradient(180deg,#100702 0,rgba(16,7,2,.6) 3%,rgba(16,7,2,0) 11%,rgba(16,7,2,0) 96%,#100702 100%)}
 .perf-low .gift,.perf-low .gifts-perks{-webkit-backdrop-filter:none;backdrop-filter:none}
 .perf-low .gifts-fx .kc{animation:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
 </style>
@@ -1525,6 +1528,28 @@ html{scroll-padding-top:88px}
  .royal-build .size-btn .size-img{width:80px}
  .royal-build .size-btn .size-img img{max-width:80px}
  .royal-build .flavor-grid{grid-template-columns:1fr}
+}
+</style>
+<style id="mobile-seam-blend">
+/* MOBILE ONLY: camufla a linha divisória entre as seções
+   (Sobre → Strawberry Brownie  e  Coleção → Caixas para presentear) */
+@media(max-width:760px){
+  /* 1) Sobre → Coleção: o fade escuro do fim do About estava desligado no mobile */
+  .about:after{display:block!important;height:15rem;bottom:-2px;z-index:4;
+    background:linear-gradient(180deg,rgba(16,6,3,0) 0%,rgba(16,6,3,.22) 20%,rgba(16,6,3,.55) 45%,rgba(16,6,3,.85) 72%,#100603 100%)}
+  /* topo da coleção entra suavemente a partir do mesmo tom */
+  .rc-m:before{content:"";position:absolute;left:0;right:0;top:0;height:9rem;z-index:1;pointer-events:none;
+    background:linear-gradient(180deg,#100603 0%,rgba(16,6,3,.7) 35%,rgba(16,6,3,.28) 70%,rgba(16,6,3,0) 100%)}
+
+  /* 2) Coleção → Caixas: a imagem de fundo do montador terminava em corte seco */
+  .royal-build:before{
+    -webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 200px),transparent 100%);
+    mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 200px),transparent 100%)}
+  .royal-collection{background-color:#100603}
+  /* e a seção de Caixas nasce do mesmo tom escuro */
+  .gifts-stage:before{content:"";position:absolute;left:0;right:0;top:0;height:7rem;z-index:0;pointer-events:none;
+    background:linear-gradient(180deg,#100603 0%,rgba(16,6,3,.6) 45%,rgba(16,6,3,0) 100%)}
+  .seam:before{display:none}
 }
 </style>
 </head>
